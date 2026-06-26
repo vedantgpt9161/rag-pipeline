@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+data/chroma_db/
+data/uploads/
+evaluation_results/
+.pytest_cache/
+*.egg-info/
+dist/
+.coverage
+coverage.xml

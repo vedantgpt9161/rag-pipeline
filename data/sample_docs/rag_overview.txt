@@ -1,0 +1,17 @@
+
+Retrieval-Augmented Generation (RAG) is an AI architecture that enhances
+large language models by retrieving relevant documents from an external
+knowledge base before generating a response.
+
+Benefits of RAG over fine-tuning:
+1. No expensive retraining — knowledge updates only require re-ingesting docs
+2. Source citations — the model can point to exact documents used
+3. Reduced hallucination — answers grounded in retrieved context
+4. Domain adaptation — works immediately on any document corpus
+
+Architecture components:
+- Document Ingestion: Load, chunk, and embed documents into a vector store
+- Retrieval: Similarity search to find relevant chunks for a query
+- Reranking: Cross-encoder to re-score and filter retrieved chunks
+- Generation: LLM uses retrieved context to answer the question
+- Evaluation: RAGAS metrics to measure answer quality automatically
