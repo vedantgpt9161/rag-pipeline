@@ -9,3 +9,4 @@ evaluation_results/
 dist/
 .coverage
 coverage.xml
+venv/
